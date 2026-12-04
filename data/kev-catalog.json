@@ -1,10 +1,11 @@
 {
 "schema_version":1,
-"catalog_version":"2026.11.30",
-"released":"2026-11-30T19:44:39.2733Z",
-"fetched":"2026-12-02T01:45:18Z",
+"catalog_version":"2026.12.03",
+"released":"2026-12-03T17:50:29.3601Z",
+"fetched":"2026-12-04T14:33:01Z",
 "source":"CISA Known Exploited Vulnerabilities Catalog",
 "entries":[
+{"id":"CVE-2026-87887","vendor":"Acronis","product":"Acronis Backup","name":"Acronis Acronis Backup Incorrect Authorization Vulnerability","added":"2026-12-03","due":"2026-12-17","ransomware":false},
 {"id":"CVE-2026-125160","vendor":"TYPO3","product":"TYPO3 CMS","name":"TYPO3 CMS Information Disclosure Vulnerability","added":"2026-11-30","due":"2026-12-14","ransomware":false},
 {"id":"CVE-2026-61500","vendor":"Rejetto","product":"HTTP File Server (HFS)","name":"Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability","added":"2026-11-30","due":"2026-12-03","ransomware":false},
 {"id":"CVE-2026-120705","vendor":"OSGeo","product":"GeoServer","name":"OSGeo GeoServer XML Injection Vulnerability","added":"2026-11-27","due":"2026-11-30","ransomware":false},
