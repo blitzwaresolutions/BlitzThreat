@@ -1,10 +1,11 @@
 {
 "schema_version":1,
-"catalog_version":"2026.12.10",
-"released":"2026-12-10T20:48:33.5411Z",
-"fetched":"2026-12-10T22:13:10Z",
+"catalog_version":"2026.12.11",
+"released":"2026-12-11T20:18:40.5654Z",
+"fetched":"2026-12-11T23:04:41Z",
 "source":"CISA Known Exploited Vulnerabilities Catalog",
 "entries":[
+{"id":"CVE-2026-140097","vendor":"Vite","product":"Vite","name":"Vite Improper Encoding or Escaping of Output Vulnerability","added":"2026-12-11","due":"2026-12-14","ransomware":false},
 {"id":"CVE-2026-136858","vendor":"JetBrains","product":"TeamCity","name":"JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability","added":"2026-12-10","due":"2026-12-13","ransomware":false},
 {"id":"CVE-2026-147577","vendor":"Fortinet","product":"FortiAnalyzer and FortiManager","name":"Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability","added":"2026-12-10","due":"2026-12-13","ransomware":false},
 {"id":"CVE-2026-0342","vendor":"Palo Alto Networks","product":"PAN-OS","name":"Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability","added":"2026-12-10","due":"2026-12-24","ransomware":false},
