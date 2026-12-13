@@ -30,8 +30,8 @@ The CVE Dashboard reads a static snapshot that a scheduled GitHub Action rebuild
 
 ```
 NVD API 2.0 + CISA KEV catalog + FIRST EPSS
-  -> scripts/fetch_cve.py (retrieve, normalize, merge, deduplicate)
-  -> scripts/validate_snapshot.py (schema and integrity checks)
+  -> fetch_cve.py (retrieve, normalize, merge, deduplicate)
+  -> validate_snapshot.py (schema and integrity checks)
   -> atomic replace of data/cve-snapshot.json (only if validation passes)
   -> dashboard.html
 ```
@@ -48,7 +48,7 @@ NVD API 2.0 + CISA KEV catalog + FIRST EPSS
 - KEV failure: the previous catalog is reused and marked "stale". EPSS failure: earlier scores are kept and the source is marked "partial" or "failed". Neither erases valid NVD data.
 - Validation also checks real calendar dates, that severity and per-day counts match the saved records, that every source reports a status, and that the total has not collapsed compared with the last snapshot.
 - Files are written to a temporary file, re-read, and only then moved into place. Unchanged data is not committed again. `ingest-status.json` records the time of the last successful snapshot.
-- The workflow runs offline tests first: `python -m unittest discover -s scripts -p "test_*.py"`.
+- The workflow runs offline tests first: `python -m unittest test_ingest`.
 
 **Setup**
 1. The workflow file must be at `.github/workflows/update-cve.yml` on the main branch. Files in the repository root are ignored by GitHub Actions.
@@ -59,7 +59,7 @@ NVD API 2.0 + CISA KEV catalog + FIRST EPSS
 **Run locally**
 ```bash
 export NVD_API_KEY=...            # optional
-python3 scripts/fetch_cve.py
+python3 fetch_cve.py
 python3 -m http.server 8080 --bind 127.0.0.1
 # then visit http://127.0.0.1:8080/bteem.html
 ```
@@ -119,7 +119,7 @@ Next:
 index.html          Redirects the root address to bteem.html
 bteem.html          Launcher (splash, SSO, threat maps)
 dashboard.html      CVE Dashboard (reads data/cve-snapshot.json)
-scripts/            fetch_cve.py, validate_snapshot.py, test_ingest.py
+(repository root) fetch_cve.py, validate_snapshot.py, test_ingest.py
 data/               cve-snapshot.json, kev-catalog.json, ingest-status.json (generated)
 .github/workflows/  update-cve.yml (scheduled refresh)
 README.md           This file
