@@ -278,7 +278,7 @@ fetch("data/ingest-status.json", { cache: "no-cache" }).then(r => r.ok ? r.json(
 fetch("data/cve-snapshot.json", { cache:"no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(s => {
   snap = s;
   if (!s.generated) { $("asof").textContent = "No data yet"; $("msg").hidden = false;
-    $("msg").textContent = "No snapshot yet. Run the 'Update CVE snapshot' workflow, or run scripts/fetch_cve.py locally."; return; }
+    $("msg").textContent = "No snapshot yet. Run the 'Update CVE snapshot' workflow, or run fetch_cve.py locally."; return; }
   $("asof").textContent = (s.sample ? "Sample snapshot " : "Snapshot ") + s.generated.replace("T", " ").replace("Z", " UTC");
   drawSummary(); drawCharts(); draw(); drawFresh(); $("banner").hidden = !s.sample;
   ["q", "sev", "sort", "kev"].forEach(id => $(id).addEventListener("input", draw));
