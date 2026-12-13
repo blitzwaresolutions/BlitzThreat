@@ -24,7 +24,7 @@ FULL_DAYS, MAX_RANGE = 30, 119    # reconcile window; NVD allows at most 120 day
 MAX_ITEMS, TIMEOUT, REUSE_HOURS = 4000, 45, 36   # MAX_ITEMS is a safety limit, not a normal cap
 SERIOUS = ("CRITICAL", "HIGH")
 VOLATILE = {"generated", "attempted", "last_nvd_sync", "fetched", "source_updated"}
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+ROOT = os.path.dirname(os.path.abspath(__file__))
 
 class IngestError(Exception):
     pass
