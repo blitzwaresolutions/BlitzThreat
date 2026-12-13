@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # BTEEM_BASE2_111626a
 """Schema and integrity checks for the BTEEM snapshot and KEV catalog (stdlib only).
-CLI: python scripts/validate_snapshot.py data/cve-snapshot.json [data/kev-catalog.json]"""
+CLI: python validate_snapshot.py data/cve-snapshot.json [data/kev-catalog.json]"""
 import json, re, sys
 from datetime import datetime, timedelta, timezone
 
