@@ -1,10 +1,13 @@
 {
 "schema_version":1,
-"catalog_version":"2026.12.16",
-"released":"2026-12-16T20:17:57.528Z",
-"fetched":"2026-12-17T12:40:37Z",
+"catalog_version":"2026.12.17",
+"released":"2026-12-17T20:04:47.4534Z",
+"fetched":"2026-12-18T12:17:07Z",
 "source":"CISA Known Exploited Vulnerabilities Catalog",
 "entries":[
+{"id":"CVE-2026-151754","vendor":"Barracuda Networks","product":"Email Security Gateway (ESG)","name":"Barracuda Email Security Gateway OS Command Injection Vulnerability","added":"2026-12-17","due":"2026-12-20","ransomware":false},
+{"id":"CVE-2026-154269","vendor":"Drupal","product":"Core","name":"Drupal Core Missing Authorization Vulnerability","added":"2026-12-17","due":"2026-12-20","ransomware":false},
+{"id":"CVE-2026-133146","vendor":"Ping Identity","product":"PingAM","name":"Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability","added":"2026-12-17","due":"2026-12-20","ransomware":false},
 {"id":"CVE-2022-32793","vendor":"Apple","product":"Multiple Products","name":"Apple Multiple Products Out-of-Bounds Write Vulnerability","added":"2026-12-16","due":"2026-12-19","ransomware":false},
 {"id":"CVE-2022-26771","vendor":"Apple","product":"Multiple Products","name":"Apple Multiple Products Out-of-Bounds Write Vulnerability","added":"2026-12-16","due":"2026-12-19","ransomware":false},
 {"id":"CVE-2024-3157","vendor":"Google","product":"Chromium","name":"Google Chromium Out-of-Bounds Write Vulnerability","added":"2026-12-16","due":"2026-12-30","ransomware":false},
