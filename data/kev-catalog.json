@@ -1,10 +1,13 @@
 {
 "schema_version":1,
-"catalog_version":"2026.12.23",
-"released":"2026-12-23T17:48:01.4745Z",
-"fetched":"2026-12-24T13:31:16Z",
+"catalog_version":"2026.12.28",
+"released":"2026-12-28T18:50:03.3861Z",
+"fetched":"2026-12-29T14:45:47Z",
 "source":"CISA Known Exploited Vulnerabilities Catalog",
 "entries":[
+{"id":"CVE-2026-152654","vendor":"SonicWall","product":"SMA1000 Appliances","name":"SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability","added":"2026-12-28","due":"2026-12-31","ransomware":false},
+{"id":"CVE-2026-139968","vendor":"Six Apart","product":"Movable Type","name":"Six Apart Movable Type Code Injection Vulnerability","added":"2026-12-28","due":"2026-12-31","ransomware":false},
+{"id":"CVE-2026-155261","vendor":"Rocket Software","product":"Rocket Terminal Emulator","name":"Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability","added":"2026-12-28","due":"2026-12-31","ransomware":false},
 {"id":"CVE-2026-156442","vendor":"Quantum","product":"CatDV","name":"Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability","added":"2026-12-23","due":"2026-12-26","ransomware":false},
 {"id":"CVE-2026-156441","vendor":"Quantum","product":"CatDV","name":"Quantum CatDV Server Missing Authentication for Critical Function Vulnerability","added":"2026-12-23","due":"2026-12-26","ransomware":false},
 {"id":"CVE-2026-125615","vendor":"Six Apart","product":"Movable Type","name":"Six Apart Movable Type OS Command Injection Vulnerability","added":"2026-12-23","due":"2026-12-26","ransomware":false},
