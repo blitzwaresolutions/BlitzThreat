@@ -1,10 +1,11 @@
 {
 "schema_version":1,
-"catalog_version":"2026.12.30",
-"released":"2026-12-30T15:51:05.4745Z",
-"fetched":"2026-12-31T14:07:19Z",
+"catalog_version":"2026.12.31",
+"released":"2026-12-31T16:00:17.7836Z",
+"fetched":"2027-01-01T14:44:08Z",
 "source":"CISA Known Exploited Vulnerabilities Catalog",
 "entries":[
+{"id":"CVE-2026-160777","vendor":"Halo Service Solutions","product":"HaloPSA","name":"Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability","added":"2026-12-31","due":"2027-01-03","ransomware":false},
 {"id":"CVE-2026-107105","vendor":"Trellix","product":"Trellix HX Console","name":"Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability","added":"2026-12-30","due":"2027-01-02","ransomware":false},
 {"id":"CVE-2026-149566","vendor":"Broadcom","product":"VMware vCenter","name":"Broadcom VMware vCenter OS Command Injection Vulnerability","added":"2026-12-30","due":"2027-01-02","ransomware":false},
 {"id":"CVE-2026-13403","vendor":"Trellix","product":"Trellix HX Console","name":"Trellix HX Console Server-Side Request Forgery Vulnerability","added":"2026-12-30","due":"2027-01-02","ransomware":false},
